@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página VSL</title>
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3775944405890132');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3775944405890132&ev=PageView&noscript=1"/>
+</noscript>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #111;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADLINE EM IMAGEM */
+.headline-image {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/* ESPAÇO DO VÍDEO */
+.video-area {
+    margin-bottom: 50px;
+}
+
+/* CARROSSEL */
+.carousel-container {
+    overflow: hidden;
+    width: 100%;
+    border-radius: 14px;
+    background: #f8f8f8;
+    padding: 20px 0;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 25px;
+    width: max-content;
+    animation: scroll 25s linear infinite;
+}
+
+.carousel-track img {
+    width: 300px;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .headline-image {
+        margin-bottom: 20px;
+    }
+
+    .carousel-track {
+        gap: 18px;
+    }
+
+    .carousel-track img {
+        width: 230px;
+    }
+
+    .video-area {
+        margin-bottom: 35px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADLINE EM IMAGEM -->
+    <img src="provas/heads.png" alt="Headline" class="headline-image">
+
+    <!-- VSL VTURB -->
+    <div class="video-area">
+        <vturb-smartplayer id="vid-69c7cdf996fd2c2d9b27ef61" style="display:block; margin:0 auto; width:100%;"></vturb-smartplayer>
+        <script type="text/javascript">
+            var s=document.createElement("script");
+            s.src="https://scripts.converteai.net/1e55acb9-adfc-4b89-a06c-716398118acb/players/69c7cdf996fd2c2d9b27ef61/v4/player.js";
+            s.async=!0;
+            document.head.appendChild(s);
+        </script>
+    </div>
+
+    <!-- CARROSSEL DE PROVA SOCIAL -->
+    <div class="carousel-container">
+        <div class="carousel-track">
+            <img src="provas/prova (1).jpg" alt="Prova Social 1">
+            <img src="provas/prova (2).jpg" alt="Prova Social 2">
+            <img src="provas/prova (3).jpg" alt="Prova Social 3">
+            <img src="provas/prova (4).jpg" alt="Prova Social 4">
+
+            <!-- LOOP -->
+            <img src="provas/prova (1).jpg" alt="Prova Social 1">
+            <img src="provas/prova (2).jpg" alt="Prova Social 2">
+            <img src="provas/prova (3).jpg" alt="Prova Social 3">
+            <img src="provas/prova (4).jpg" alt="Prova Social 4">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
